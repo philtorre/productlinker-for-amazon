@@ -2,6 +2,8 @@
 
 A WordPress plugin that lets you create and manage product lists with your Amazon Associates ID - no API required.
 
+https://wordpress.org/plugins/productlinker-for-amazon
+
 This plugin is not affiliated with or endorsed by Amazon. Amazon is a trademark of Amazon.com, Inc.
 
 ## Description
